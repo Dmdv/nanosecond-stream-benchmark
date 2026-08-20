@@ -1,0 +1,30 @@
+# Build artifacts & binaries
+**/bench_*
+**/target/
+**/*.o
+**/*.a
+**/*.dylib
+**/*.so
+**/*.cmi
+**/*.cmo
+**/*.cmx
+**/*.cmxa
+**/*.exe
+**/*.out
+**/*.incomplete
+
+# Cargo / Rust
+**/*.rs.bk
+Cargo.lock
+
+# macOS / OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Zig cache
+.zig-cache/
+zig-out/
